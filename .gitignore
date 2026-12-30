@@ -1,0 +1,32 @@
+# Build & cache artifacts
+build/
+build-*/
+.cache/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Large model weights, datasets, dumps, and results
+models/
+data/
+results/
+artifacts/
+*.gguf
+*.bin
+*.safetensors
+*.npy
+*.npz
+*.pt
+*.sprobe
+
+# Editor & OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+compile_commands.json
+
+# Internal planning notes (keep local only)
+docs/master_plan.md
