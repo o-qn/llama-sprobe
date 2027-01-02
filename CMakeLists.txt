@@ -64,6 +64,9 @@ endif()
 if(SPROBE_BUILD_APPS)
     add_executable(sprobe-preflight apps/sprobe_preflight.cpp)
     target_link_libraries(sprobe-preflight PRIVATE sprobe)
+
+    add_executable(sprobe-dump apps/sprobe_dump.cpp)
+    target_link_libraries(sprobe-dump PRIVATE sprobe)
 endif()
 
 if(SPROBE_BUILD_TESTS)
